@@ -1,0 +1,11 @@
+{
+  "model": "mobilenet",
+  "accuracy": 0.9333333333333333,
+  "precision_macro": 0.9333708279550065,
+  "recall_macro": 0.9328617500802172,
+  "f1_macro": 0.9329716843318725,
+  "params": 1522981,
+  "size_mb": 6.22,
+  "inference_ms": 7.47,
+  "device": "cpu"
+}

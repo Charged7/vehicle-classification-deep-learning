@@ -1,0 +1,11 @@
+{
+  "model": "resnet18",
+  "accuracy": 0.9155555555555556,
+  "precision_macro": 0.9186567445058857,
+  "recall_macro": 0.9156604860751957,
+  "f1_macro": 0.9139512515545238,
+  "params": 11179077,
+  "size_mb": 44.79,
+  "inference_ms": 24.44,
+  "device": "cpu"
+}

@@ -1,0 +1,11 @@
+{
+  "model": "cnn",
+  "accuracy": 0.6577777777777778,
+  "precision_macro": 0.6603155608913264,
+  "recall_macro": 0.6543083525097502,
+  "f1_macro": 0.6440476552798342,
+  "params": 390661,
+  "size_mb": 1.58,
+  "inference_ms": 10.38,
+  "device": "cpu"
+}

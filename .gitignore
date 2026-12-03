@@ -1,0 +1,33 @@
+# Dataset
+/data/*
+
+# Model weights
+/models/*.pt
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+# Dataset
+/cifar_raw/
+
+# Archives
+/train.zip
+
+# Word documents
+*.doc
+*.docx
+
+# Model weights
+/models/*.pt
