@@ -1,5 +1,9 @@
 # Dataset
+/cifar_raw/
 /data/*
+
+# Archives
+/train.zip
 
 # Model weights
 /models/*.pt
@@ -19,15 +23,7 @@ venv/
 # OS
 .DS_Store
 Thumbs.db
-# Dataset
-/cifar_raw/
-
-# Archives
-/train.zip
 
 # Word documents
 *.doc
 *.docx
-
-# Model weights
-/models/*.pt
